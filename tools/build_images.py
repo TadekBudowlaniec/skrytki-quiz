@@ -1,4 +1,5 @@
 """Narzędzie (uruchamiane ręcznie): kopiuje stronę do _build/ i generuje zdjęcia skrytek z rozpiski (Google Drive, HEIC).
+Wymagania: pip install -r tools/wymagania.txt (pillow, pillow-heif)
 Uruchamiane przez Vercel (buildCommand). Lokalnie: python3 build.py [katalog_z_plikami_heic]"""
 import os, sys, shutil, urllib.request, io
 from PIL import Image, ImageOps
